@@ -1,0 +1,22 @@
+.permanent-marker-regular {
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+h1{
+  color: orange;
+  text-shadow:2px 2px black;
+}
+#stage{
+    color: orange;
+}
+#fightButton{
+  background-color: orange;
+  color: white;
+  border-radius: 4px;
+  border: none;
+  margin-top: 30px;
+}
+body{
+  text-align: center;
+}
